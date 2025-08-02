@@ -1,0 +1,19 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"hello_world": "Hello, {name} from en!",
+	"title": "Mystic Merchant",
+	"description": "An item shop by NatchaLatte, a player from the LunarPixel server! Buy Minecraft coins, protection scrolls, and rare items – all in one place.",
+	"light_mode": "Light",
+	"dark_mode": "Dark",
+	"system_mode": "System",
+	"brand": "Mystic Merchant",
+	"click_here": "Click here",
+	"contact_discord": "Interested in purchasing? Contact us on Discord",
+	"name": "Item name",
+	"image": "Image",
+	"quantity": "Quantity",
+	"price": "Price",
+	"status": "Status",
+	"in_stock": "In Stock",
+	"out_of_stock": "Out of Stock"
+}

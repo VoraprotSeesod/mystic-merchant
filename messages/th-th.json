@@ -1,0 +1,19 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"hello_world": "Hello, {name} from th-th!",
+	"title": "Mystic Merchant",
+	"description": "ร้านขายไอเทมโดย NatchaLatte ผู้เล่นเซิร์ฟ LunarPixel! ขายเงิน Minecraft, ใบกันแตก, ของแรร์ ครบจบในเว็บเดียว",
+	"light_mode": "สว่าง",
+	"dark_mode": "มืด",
+	"system_mode": "ระบบ",
+	"brand": "Mystic Merchant",
+	"click_here": "คลิกที่นี่",
+	"contact_discord": "สนใจสั่งซื้อ ทักแชตดิสคอร์ด",
+	"name": "ชื่อไอเทม",
+	"image": "รูปภาพ",
+	"quantity": "จำนวน",
+	"price": "ราคา",
+	"status": "สถานะ",
+	"in_stock": "มีสินค้า",
+	"out_of_stock": "สินค้าหมด"
+}
